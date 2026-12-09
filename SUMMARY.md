@@ -261,6 +261,7 @@
     * [Налаштування та авторизація](platizhni-vidzheti-dlya-cms/opencart/nalashtuvannya-ta-avtorizaciya.md)
     * [Функціонал та опис платіжного модуля](platizhni-vidzheti-dlya-cms/opencart/funkcional-ta-opis-platizhnogo-modulya.md)
     * [Структура бази даних](platizhni-vidzheti-dlya-cms/opencart/struktura-bazi-danikh.md)
+    * [Фіскалізація](platizhni-vidzheti-dlya-cms/opencart/fiskalizaciya.md)
   * [WordPress](platizhni-vidzheti-dlya-cms/wordpress/README.md)
     * [Інструкція по встановленню](platizhni-vidzheti-dlya-cms/wordpress/instrukciya-po-vstanovlennyu.md)
     * [Налаштування та авторизація](platizhni-vidzheti-dlya-cms/wordpress/nalashtuvannya-ta-avtorizaciya.md)
