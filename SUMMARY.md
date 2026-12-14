@@ -268,6 +268,7 @@
     * [Функціонал](platizhni-vidzheti-dlya-cms/wordpress/funkcional.md)
     * [Валідація customerData](platizhni-vidzheti-dlya-cms/wordpress/validaciya-customerdata.md)
     * [Усунення проблем (FAQ)](platizhni-vidzheti-dlya-cms/wordpress/usunennya-problem-faq.md)
+    * [Фіскалізація](platizhni-vidzheti-dlya-cms/wordpress/fiskalizaciya.md)
   * [PrestaShop](platizhni-vidzheti-dlya-cms/prestashop/README.md)
     * [Інструкція по встановленню](platizhni-vidzheti-dlya-cms/prestashop/instrukciya-po-vstanovlennyu.md)
     * [Налаштування та авторизація](platizhni-vidzheti-dlya-cms/prestashop/nalashtuvannya-ta-avtorizaciya.md)
