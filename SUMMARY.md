@@ -280,6 +280,7 @@
     * [Налаштування та авторизація](platizhni-vidzheti-dlya-cms/magento-2/nalashtuvannya-ta-avtorizaci.md)
     * [Функціонал](platizhni-vidzheti-dlya-cms/magento-2/funkcional.md)
     * [Валідація customerData](platizhni-vidzheti-dlya-cms/magento-2/validaciya-customerdata.md)
+    * [Фіскалізація](platizhni-vidzheti-dlya-cms/magento-2/fiskalizaciya.md)
   * [Joomla! + VirtueMart](platizhni-vidzheti-dlya-cms/joomla-+-virtuemart/README.md)
     * [Інструкція по встановленню](platizhni-vidzheti-dlya-cms/joomla-+-virtuemart/instrukciya-po-vstanovlennyu.md)
     * [Налаштування та авторизація](platizhni-vidzheti-dlya-cms/joomla-+-virtuemart/nalashtuvannya-ta-avtorizaciya.md)
