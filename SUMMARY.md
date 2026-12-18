@@ -1,6 +1,19 @@
 # Table of contents
 
 * [E Commerce платформа AlliancePay v2.62.0](README.md)
+* [OpenAPI](openapi/README.md)
+  * ```yaml
+    type: builtin:openapi
+    props:
+      models: true
+      downloadLink: true
+      grouping: by-operation
+    dependencies:
+      spec:
+        ref:
+          kind: openapi
+          spec: AlliancePay-GitBook
+    ```
 * [Аутентифікація](autentifikaciya.md)
 * [Криптування даних](kriptuvannya-danikh.md)
 * [Авторизація](avtorizaciya.md)
