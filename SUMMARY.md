@@ -1,6 +1,6 @@
 # Table of contents
 
-* [E Commerce платформа AlliancePay v2.62.0](README.md)
+* [E Commerce платформа AlliancePay v2.64.0](README.md)
 * [OpenAPI](openapi/README.md)
   * ```yaml
     type: builtin:openapi
